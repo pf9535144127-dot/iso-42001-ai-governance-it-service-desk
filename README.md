@@ -558,6 +558,7 @@ Responsible AI is not a one-time implementation activity. It is an ongoing manag
 By combining ISO/IEC 42001 with the NIST AI RMF, organisations can establish a structured AI governance system while applying a practical, risk-based approach to responsible AI adoption.
 
 References
+
 [ISO/IEC 42001 – Official Standard](https://www.iso.org/standard/81230.html)
 
 [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
