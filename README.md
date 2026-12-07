@@ -562,6 +562,7 @@ References
 
 [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
 
-https://doi.org/10.6028/NIST.AI.100-1
+[NIST AI RMF 1.0 – Full Publication (PDF)](https://doi.org/10.6028/NIST.AI.100-1)
+
 
 Portfolio note: GlobalTech Services Ltd. and the operational examples in this case study are fictional and are provided for learning and demonstration purposes. The case study illustrates an understanding of the frameworks; it does not claim that an organisation has been certified or that an actual AIMS audit has been conducted.
