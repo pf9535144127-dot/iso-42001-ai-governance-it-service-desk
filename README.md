@@ -23,7 +23,7 @@ Identify recurring incidents and potential service disruptions.
 
 The challenge is to achieve operational efficiency while ensuring that AI remains reliable, secure, accountable and subject to appropriate human oversight.
 
-Integrating ISO/IEC 42001 with the NIST AI RMF(https://airc.nist.gov/AI_RMF_Knowledge_Base/Playbook?utm_source=chatgpt.com)
+Integrating ISO/IEC 42001 with the NIST AI RMF
 
 Both frameworks support responsible AI, but they serve different purposes.
 
