@@ -465,7 +465,7 @@ When an AI-related failure occurs, it corrects the immediate issue, investigates
 
 
 <details>
-<summary><strong>**Explore further – Subclauses 10.1 to 10.2**(Click to expand)</strong></summary>
+<summary><strong>Explore further – Subclauses 10.1 to 10.2(Click to expand)</strong></summary>
 
 **10.1 – Continual improvement**
 
