@@ -162,7 +162,7 @@ GlobalTech's leadership:
 **Example:** If the AI repeatedly misclassifies critical incidents, the organisation must have clearly defined ownership and escalation authority to investigate the issue and decide whether the affected AI function should be restricted.
 
 <details>
-<summary><strong>** Explore further – Subclauses 5.1 to 5.3(Click to expand**)</strong></summary>
+<summary><strong>** Explore further – Subclauses 5.1 to 5.3**(Click to expand)</strong></summary>
 
 **5.1 – Leadership and commitment**
 
@@ -196,7 +196,7 @@ Define who is responsible and accountable for AI governance activities.
 | Service Desk agents | Validate recommendations and report AI-related issues. |
 
 > **Key takeaway:** Responsible AI needs visible leadership, clear accountability and defined ownership.
-
+</details>
 ---
 
 ## Clause 6 – Planning
@@ -223,7 +223,7 @@ It then defines controls, assigns risk owners and establishes performance object
 **Example:** GlobalTech sets an illustrative target of at least 95% incident classification accuracy, subject to baseline testing, and requires human validation of all critical incident classifications.
 
 <details>
-<summary><strong>** Explore further – Subclauses 6.1 to 6.3(Click to expand**)</strong></summary>
+<summary><strong>** Explore further – Subclauses 6.1 to 6.3**(Click to expand)</strong></summary>
 
 **6.1 – Actions to address risks and opportunities**
 
@@ -258,7 +258,7 @@ Assess and control changes that could affect the AIMS or the AI system.
 *Example:* Before introducing a new AI model or changing ticket prioritisation logic, GlobalTech assesses the impact, tests the change, obtains approval and monitors performance after deployment.
 
 > **Key takeaway:** Identify risks, establish measurable objectives and control changes before they affect business operations.
-
+</details>
 ---
 
 ## Clause 7 – Support
@@ -284,7 +284,8 @@ It also ensures that teams responsible for security, privacy and vendor manageme
 
 **Example:** An agent receives an AI-generated solution that could expose customer information. The agent must know not to follow the recommendation blindly and must report the concern through the defined process.
 
-### Explore further – Subclauses 7.1 to 7.5
+<details>
+<summary><strong>** Explore further – Subclauses 7.1 to 7.5**(Click to expand)</strong></summary>
 
 **7.1 – Resources**
 
@@ -323,7 +324,7 @@ Maintain the documented information required by the AIMS and retain appropriate 
 - AI performance reports and incident records.
 
 > **Key takeaway:** Responsible AI depends on competent people, adequate resources, clear communication and documented evidence.
-
+<details>
 ---
 
 ## Clause 8 – Operation
@@ -349,7 +350,8 @@ GlobalTech establishes operational controls for:
 
 **Example:** During a major network outage, the AI incorrectly classifies several critical tickets as low priority. Service Desk agents follow the established major incident process, override the AI classifications and escalate the issue. The AI failure is recorded for investigation and corrective action.
 
-### Explore further – Subclauses 8.1 to 8.4
+<details>
+<summary><strong>** Explore further – Subclauses 8.1 to 8.4**(Click to expand)</strong></summary>
 
 **8.1 – Operational planning and control**
 
@@ -376,7 +378,7 @@ Assess the potential consequences of the AI system for individuals, groups and s
 *Example:* GlobalTech considers whether incorrect recommendations, inappropriate access to ticket information or automated prioritisation could adversely affect employees, customers or service availability.
 
 > **Key takeaway:** Turn governance plans into operational controls and ensure AI risks are managed throughout the system lifecycle.
-
+<details>
 ---
 
 ## Clause 9 – Performance Evaluation
@@ -403,7 +405,8 @@ It also conducts internal audits and presents significant findings to senior man
 
 **Example:** The AI platform has a classification accuracy target of 95%, but monthly monitoring shows only 92%. GlobalTech investigates the gap, identifies contributing factors and agrees on corrective actions.
 
-### Explore further – Subclauses 9.1 to 9.3
+<details>
+<summary><strong>**Explore further – Subclauses 9.1 to 9.3**(Click to expand)</strong></summary>
 
 **9.1 – Monitoring, measurement, analysis and evaluation**
 
@@ -433,7 +436,7 @@ Top management reviews the AIMS at planned intervals to ensure its continuing su
 *Example:* GlobalTech's management reviews AI performance, audit findings, risk trends, incidents, stakeholder feedback and improvement opportunities, then decides whether additional controls or resources are required.
 
 > **Key takeaway:** Measure AI performance, independently check governance controls and ensure leadership reviews the results.
-
+<details>
 ---
 
 ## Clause 10 – Improvement
@@ -460,7 +463,9 @@ When an AI-related failure occurs, it corrects the immediate issue, investigates
 
 **Example:** The AI repeatedly assigns critical network incidents a low priority. GlobalTech corrects the affected tickets, investigates the underlying cause, improves the classification controls and validates the changes before continuing normal use.
 
-### Explore further – Subclauses 10.1 to 10.2
+
+<details>
+<summary><strong>**Explore further – Subclauses 10.1 to 10.2**(Click to expand)</strong></summary>
 
 **10.1 – Continual improvement**
 
@@ -489,7 +494,7 @@ When a nonconformity occurs, the organisation must:
 | Effectiveness review | Monitor performance to confirm the issue has been addressed and does not recur. |
 
 > **Key takeaway:** Correct the problem, address its root cause and continually improve the AI governance framework.
-
+<details>
 ---
 
 # 5. Understanding Annex A and Annex B
