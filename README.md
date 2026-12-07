@@ -109,7 +109,7 @@ Before deploying its AI Service Desk, GlobalTech evaluates:
 **Example:** If historical ticket data is incomplete, the AI may incorrectly classify critical incidents, resulting in delayed escalation and SLA breaches.
 
 <details>
-<summary><strong>**Explore further – Subclauses 4.1 to 4.4** (Click to expand)</strong></summary>
+<summary><strong>Explore further – Subclauses 4.1 to 4.4 (Click to expand)</strong></summary>
 
 **4.1 – Understanding the organisation and its context**
 
@@ -162,7 +162,7 @@ GlobalTech's leadership:
 **Example:** If the AI repeatedly misclassifies critical incidents, the organisation must have clearly defined ownership and escalation authority to investigate the issue and decide whether the affected AI function should be restricted.
 
 <details>
-<summary><strong>** Explore further – Subclauses 5.1 to 5.3**(Click to expand)</strong></summary>
+<summary><strong>Explore further – Subclauses 5.1 to 5.3(Click to expand)</strong></summary>
 
 **5.1 – Leadership and commitment**
 
@@ -223,7 +223,7 @@ It then defines controls, assigns risk owners and establishes performance object
 **Example:** GlobalTech sets an illustrative target of at least 95% incident classification accuracy, subject to baseline testing, and requires human validation of all critical incident classifications.
 
 <details>
-<summary><strong>** Explore further – Subclauses 6.1 to 6.3**(Click to expand)</strong></summary>
+<summary><strong>Explore further – Subclauses 6.1 to 6.3(Click to expand)</strong></summary>
 
 **6.1 – Actions to address risks and opportunities**
 
@@ -285,7 +285,7 @@ It also ensures that teams responsible for security, privacy and vendor manageme
 **Example:** An agent receives an AI-generated solution that could expose customer information. The agent must know not to follow the recommendation blindly and must report the concern through the defined process.
 
 <details>
-<summary><strong>** Explore further – Subclauses 7.1 to 7.5**(Click to expand)</strong></summary>
+<summary><strong> Explore further – Subclauses 7.1 to 7.5(Click to expand)</strong></summary>
 
 **7.1 – Resources**
 
@@ -351,7 +351,7 @@ GlobalTech establishes operational controls for:
 **Example:** During a major network outage, the AI incorrectly classifies several critical tickets as low priority. Service Desk agents follow the established major incident process, override the AI classifications and escalate the issue. The AI failure is recorded for investigation and corrective action.
 
 <details>
-<summary><strong>** Explore further – Subclauses 8.1 to 8.4**(Click to expand)</strong></summary>
+<summary><strong>Explore further – Subclauses 8.1 to 8.4(Click to expand)</strong></summary>
 
 **8.1 – Operational planning and control**
 
@@ -406,7 +406,7 @@ It also conducts internal audits and presents significant findings to senior man
 **Example:** The AI platform has a classification accuracy target of 95%, but monthly monitoring shows only 92%. GlobalTech investigates the gap, identifies contributing factors and agrees on corrective actions.
 
 <details>
-<summary><strong>**Explore further – Subclauses 9.1 to 9.3**(Click to expand)</strong></summary>
+<summary><strong>Explore further – Subclauses 9.1 to 9.3(Click to expand)</strong></summary>
 
 **9.1 – Monitoring, measurement, analysis and evaluation**
 
