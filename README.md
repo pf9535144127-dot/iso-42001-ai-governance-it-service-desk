@@ -324,7 +324,7 @@ Maintain the documented information required by the AIMS and retain appropriate 
 - AI performance reports and incident records.
 
 > **Key takeaway:** Responsible AI depends on competent people, adequate resources, clear communication and documented evidence.
-<details>
+</details>
 ---
 
 ## Clause 8 – Operation
@@ -378,7 +378,7 @@ Assess the potential consequences of the AI system for individuals, groups and s
 *Example:* GlobalTech considers whether incorrect recommendations, inappropriate access to ticket information or automated prioritisation could adversely affect employees, customers or service availability.
 
 > **Key takeaway:** Turn governance plans into operational controls and ensure AI risks are managed throughout the system lifecycle.
-<details>
+</details>
 ---
 
 ## Clause 9 – Performance Evaluation
@@ -436,7 +436,7 @@ Top management reviews the AIMS at planned intervals to ensure its continuing su
 *Example:* GlobalTech's management reviews AI performance, audit findings, risk trends, incidents, stakeholder feedback and improvement opportunities, then decides whether additional controls or resources are required.
 
 > **Key takeaway:** Measure AI performance, independently check governance controls and ensure leadership reviews the results.
-<details>
+</details>
 ---
 
 ## Clause 10 – Improvement
@@ -494,7 +494,7 @@ When a nonconformity occurs, the organisation must:
 | Effectiveness review | Monitor performance to confirm the issue has been addressed and does not recur. |
 
 > **Key takeaway:** Correct the problem, address its root cause and continually improve the AI governance framework.
-<details>
+</details>
 ---
 
 # 5. Understanding Annex A and Annex B
