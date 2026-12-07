@@ -13,17 +13,12 @@ The business scenario
 
 GlobalTech Services Ltd. (fictional) introduces a third-party AI-powered IT Service Desk platform to:
 
-Automatically classify and prioritise incidents.
-
-Recommend solutions using historical tickets and knowledge articles.
-
-Assign tickets to appropriate support teams.
-
-Identify recurring incidents and potential service disruptions.
-
-The challenge is to achieve operational efficiency while ensuring that AI remains reliable, secure, accountable and subject to appropriate human oversight.
-
-Integrating ISO/IEC 42001 with the NIST AI RMF
+-Automatically classify and prioritise incidents.
+-Recommend solutions using historical tickets and knowledge articles.
+-Assign tickets to appropriate support teams.
+-Identify recurring incidents and potential service disruptions.
+-The challenge is to achieve operational efficiency while ensuring that AI remains reliable, secure, accountable and subject to appropriate human oversight.
+-Integrating ISO/IEC 42001 with the NIST AI RMF
 
 Both frameworks support responsible AI, but they serve different purposes.
 
@@ -43,13 +38,10 @@ How NIST AI RMF works
 
 The NIST AI RMF is organised around four core functions:
 
-GOVERN: Establish AI governance, accountability, policies and risk culture.
-
-MAP: Understand the AI system, its context, stakeholders and potential risks.
-
-MEASURE: Assess and monitor AI risks, performance and trustworthiness.
-
-MANAGE: Prioritise risks, implement controls and monitor risk treatment.
+-GOVERN: Establish AI governance, accountability, policies and risk culture.
+-MAP: Understand the AI system, its context, stakeholders and potential risks.
+-MEASURE: Assess and monitor AI risks, performance and trustworthiness.
+-MANAGE: Prioritise risks, implement controls and monitor risk treatment.
 
 In practice – GlobalTech
 
@@ -61,7 +53,8 @@ Official NIST AI Risk Management Framework
 
 Understanding ISO/IEC 42001 – The Seven Main Clauses
 
-Clause 4 – Context of the Organisation
+	### Heading
+  Clause 4 – Context of the Organisation
 
 What does it mean?
 
