@@ -1,10 +1,7 @@
 # ISO 42001 AI Service Desk governance case study
 A practical case study applying ISO/IEC 42001 and the NIST AI RMF to an AI-powered IT Service Desk.
-Responsible AI Governance
 
-Applying ISO/IEC 42001:2023 to an AI-powered IT Service Desk
-
-A practical case study | Artificial Intelligence Management System (AIMS)
+The case study explores responsible AI adoption through organisational governance, risk management, accountability and continual improvement.
 
 Introduction
 
@@ -26,7 +23,7 @@ Identify recurring incidents and potential service disruptions.
 
 The challenge is to achieve operational efficiency while ensuring that AI remains reliable, secure, accountable and subject to appropriate human oversight.
 
-Integrating ISO/IEC 42001 with the NIST AI RMF
+Integrating ISO/IEC 42001 with the NIST AI RMF(https://airc.nist.gov/AI_RMF_Knowledge_Base/Playbook?utm_source=chatgpt.com)
 
 Both frameworks support responsible AI, but they serve different purposes.
 
