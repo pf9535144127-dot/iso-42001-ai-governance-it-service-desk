@@ -108,7 +108,8 @@ Before deploying its AI Service Desk, GlobalTech evaluates:
 
 **Example:** If historical ticket data is incomplete, the AI may incorrectly classify critical incidents, resulting in delayed escalation and SLA breaches.
 
-### Explore further – Subclauses 4.1 to 4.4
+<details>
+<summary><strong>**Explore further – Subclauses 4.1 to 4.4** (Click to expand)</strong></summary>
 
 **4.1 – Understanding the organisation and its context**
 
@@ -136,7 +137,7 @@ Establish, implement, maintain and continually improve the AIMS, including its n
 *Example:* GlobalTech establishes an AI policy, risk management procedures, operational controls, performance reviews and improvement processes.
 
 > **Key takeaway:** Understand the organisation and its environment before deciding how AI should be governed.
-
+</details>
 ---
 
 ## Clause 5 – Leadership
