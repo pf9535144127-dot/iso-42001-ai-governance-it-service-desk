@@ -161,7 +161,8 @@ GlobalTech's leadership:
 
 **Example:** If the AI repeatedly misclassifies critical incidents, the organisation must have clearly defined ownership and escalation authority to investigate the issue and decide whether the affected AI function should be restricted.
 
-### Explore further – Subclauses 5.1 to 5.3
+<details>
+<summary><strong>** Explore further – Subclauses 5.1 to 5.3(Click to expand**)</strong></summary>
 
 **5.1 – Leadership and commitment**
 
@@ -221,7 +222,8 @@ It then defines controls, assigns risk owners and establishes performance object
 
 **Example:** GlobalTech sets an illustrative target of at least 95% incident classification accuracy, subject to baseline testing, and requires human validation of all critical incident classifications.
 
-### Explore further – Subclauses 6.1 to 6.3
+<details>
+<summary><strong>** Explore further – Subclauses 6.1 to 6.3(Click to expand**)</strong></summary>
 
 **6.1 – Actions to address risks and opportunities**
 
