@@ -3,7 +3,8 @@ A practical case study applying ISO/IEC 42001 and the NIST AI RMF to an AI-power
 
 The case study explores responsible AI adoption through organisational governance, risk management, accountability and continual improvement.
 
-Introduction
+</Markdown>
+#Introduction
 
 AI is transforming how organisations operate, automate processes and make decisions. However, adopting AI without appropriate governance can introduce risks relating to accuracy, accountability, data privacy, security and business continuity.
 
@@ -12,7 +13,7 @@ This case study explores how an organisation can apply ISO/IEC 42001:2023 and th
 The business scenario
 
 GlobalTech Services Ltd. (fictional) introduces a third-party AI-powered IT Service Desk platform to:
-
+</Markdown>
 -Automatically classify and prioritise incidents.
 
 -Recommend solutions using historical tickets and knowledge articles.
@@ -30,7 +31,7 @@ Both frameworks support responsible AI, but they serve different purposes.
 Framework
 
 Primary focus
-
+</Markdown>
 ISO/IEC 42001:2023
 
 Establishes an organisation-wide AI Management System with leadership, policies, responsibilities, controls and continual improvement.
@@ -42,7 +43,7 @@ Provides a practical framework for identifying, assessing, measuring and managin
 How NIST AI RMF works
 
 The NIST AI RMF is organised around four core functions:
-
+</Markdown>
 -GOVERN: Establish AI governance, accountability, policies and risk culture.
 
 -MAP: Understand the AI system, its context, stakeholders and potential risks.
@@ -59,9 +60,9 @@ The frameworks complement each other; they are not interchangeable, and their re
 
 Official NIST AI Risk Management Framework
 
-Understanding ISO/IEC 42001 – The Seven Main Clauses
+#Understanding ISO/IEC 42001 – The Seven Main Clauses
 
-  Clause 4 – Context of the Organisation
+ ##Clause 4 – Context of the Organisation
 
 What does it mean?
 
